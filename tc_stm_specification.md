@@ -11,10 +11,10 @@ Full legal text: https://creativecommons.org/publicdomain/zero/1.0/
 
 **Initial Publication Date:** 22-May-2026<br>
 **Specification Version:** 1.0<br>
-**Version Publication Date:** 22-May-2026<br>
-**Specification Revision:** 26.05.22.0<br>
-**Revision Date:** 22-May-2026<br>
-**Status:** Released<br>
+**Version Publication Date:** 19-Dec-2026<br>
+**Specification Revision:** 26.12.19.0<br>
+**Revision Date:** 19-Dec-2026<br>
+**Status:** ==DEPRECATED==<br>
 
 **Declaration:**
 
@@ -25,6 +25,9 @@ This specification provides the complete public disclosure required by United St
 ---
 
 ## Section 1: Introduction
+
+> ==**IMPORTANT:** TC\~STM Version 1.0 is DEPRECATED. Version 2.0 does not include backward compatibility. Implementers who are using the Version 1.0 specification should immediately upgrade to Version 2.0.==
+
 Tin\~Can Simple Tone Modulation (TC\~STM) is a digital communications solution designed for extreme weak signal (<= -20 dB SNR) amateur radio HF SSB data communications. It attempts to create an adaptable open source solution that is unencumbered by patented, copyrighted, or proprietary intellectual property claims, or reliance on proprietary components. The design is modeled on long-standing single and multi-tone modulation methods.
 
 **Project Name:** The official project name is **Tin\~Can**. It is a reference to the 'tin can telephone' made by connecting two large metal cans with a tightly stretched string. The tilde is reminiscent of a slack string (weak signal) connecting the cans which makes communications difficult.
@@ -286,9 +289,10 @@ Disclosure: The xAI Grok chat-bot provided valuable help with refining and valid
 
 ## Appendix A: Specification Revision History
 | Version | Date | Changes |
-|---------|------|---------|
+|:---------:|:------:|---------|
 | 1.0     | 22-May-2026  | Initial public release |
 
 ### A.1 Change Log
-22-May-2026: Initial public release
-22-May-2026: Removed HTML style that github did not like. Update change log.
+22-May-2026: Initial public release>br>
+22-May-2026: Removed HTML style that github did not like. Update change log.<br>
+19-Dec-2026: ==DEPRECATED==<br>
