@@ -14,7 +14,7 @@ Full legal text: https://creativecommons.org/publicdomain/zero/1.0/
 **Version Publication Date:** 19-Dec-2026<br>
 **Specification Revision:** 26.12.19.0<br>
 **Revision Date:** 19-Dec-2026<br>
-**Status:** ==DEPRECATED==<br>
+**Status:** DEPRECATED<br>
 
 **Declaration:**
 
@@ -26,7 +26,8 @@ This specification provides the complete public disclosure required by United St
 
 ## Section 1: Introduction
 
-> ==**IMPORTANT:** TC\~STM Version 1.0 is DEPRECATED. Version 2.0 does not include backward compatibility. Implementers who are using the Version 1.0 specification should immediately upgrade to Version 2.0.==
+> [!IMPORTANT]
+> TC\~STM Version 1.0 is DEPRECATED. Version 2.0 does not include backward compatibility. Implementers who are using the Version 1.0 specification should immediately upgrade to Version 2.0.
 
 Tin\~Can Simple Tone Modulation (TC\~STM) is a digital communications solution designed for extreme weak signal (<= -20 dB SNR) amateur radio HF SSB data communications. It attempts to create an adaptable open source solution that is unencumbered by patented, copyrighted, or proprietary intellectual property claims, or reliance on proprietary components. The design is modeled on long-standing single and multi-tone modulation methods.
 
